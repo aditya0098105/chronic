@@ -1,1 +1,38 @@
-# CIU Website Project
+# CIU Care Center
+
+A fully responsive medical website for Chronic Idiopathic Urticaria (CIU) built with Next.js 13, TypeScript, Tailwind CSS, and modern interactive features.
+
+## Features
+- Multi-page experience: Home, About CIU, Symptoms & Diagnosis, Treatment & Management, Patient Diary, Blog, Contact, and custom 404
+- Sticky navbar with dark-mode toggle, animated hero, responsive layouts, and reusable UI components
+- Markdown-powered blog with dynamic slug pages and SEO-ready metadata
+- Patient diary with localStorage persistence and Chart.js visualization
+- Multi-tab treatment section, severity scoring table, FAQ, timeline, SVG infographic, and interactive risk calculator
+- Contact form posting to a Next.js Route Handler API
+
+## Getting Started
+
+### 1. Install dependencies
+```bash
+npm install
+```
+
+### 2. Run the development server
+```bash
+npm run dev
+```
+Visit [http://localhost:3000](http://localhost:3000) to view the site. Edits in the `app/` or `components/` directories trigger hot reloads.
+
+### 3. Create production build
+```bash
+npm run build
+npm start
+```
+
+## Content Management
+- Blog posts live in `content/blog/*.md`. Use the provided front matter (`title`, `excerpt`, `date`, `author`) and Markdown body to publish new articles.
+- Assets such as SVG infographics can be added under `public/` and referenced via `/` paths.
+
+## Environment Notes
+- Contact form currently logs submissions server-side. Integrate with an email service (Resend, SES, etc.) inside `app/api/contact/route.ts` for production use.
+- LocalStorage-based diary data is persisted per browser/device.
